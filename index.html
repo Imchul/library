@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Library</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="lock" class="lock" hidden>
+  <div class="lock-box">
+    <div class="lock-title">🔒 잠긴 라이브러리</div>
+    <p class="lock-desc">비밀번호를 입력하면 이 브라우저 안에서만 내용을 풀어 보여 줍니다.</p>
+    <input id="pw" type="password" autocomplete="current-password" placeholder="비밀번호" enterkeyhint="go">
+    <label class="remember"><input id="remember" type="checkbox"> 이 기기에서 기억하기</label>
+    <button id="unlock" class="btn primary">열기</button>
+    <div id="lockMsg" class="lock-msg" role="status"></div>
+  </div>
+</div>
+<div id="app" hidden>
+  <header class="topbar">
+    <div class="topbar-row">
+      <button id="home" class="brand">콘텐츠 라이브러리</button>
+      <div class="spacer"></div>
+      <button id="listBtn" class="btn">📚 전체 목록</button>
+      <button id="lockBtn" class="btn quiet" title="잠그기">🔒</button>
+    </div>
+    <div class="topbar-row filters">
+      <input id="q" type="search" placeholder="검색 (제목·요약·본문·태그)" enterkeyhint="search">
+      <select id="cat"><option value="">모든 분야</option></select>
+      <select id="tag"><option value="">모든 태그</option></select>
+    </div>
+    <div id="listPanel" class="list-panel" hidden></div>
+  </header>
+  <main id="main"></main>
+  <button id="toTop" class="to-top" hidden>맨 위로</button>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

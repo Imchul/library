@@ -1,0 +1,7 @@
+{
+ "v": 1,
+ "kdf": "PBKDF2-SHA256",
+ "iter": 400000,
+ "salt": "MGqe2YFRd3qJwhvAiPBocw==",
+ "cipher": "AES-256-GCM"
+}
