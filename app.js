@@ -202,7 +202,7 @@ function renderItem(it) {
     <p class="r-sum">${inline(it.summary)}</p>
     ${it.url ? `<a class="linkcard" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer"><b>원문 보기 ↗</b><span>${esc(it.url)}</span></a>` : ""}
     ${it.insights ? `<section class="insights md"><div class="lead">💡 인사이트</div>${md(it.insights)}</section>` : ""}
-    <div class="section-label">본문 (한국어 번역)</div>
+    <div class="section-label">${esc(it.bodyLabel || "본문 (한국어 번역)")}</div>
     <section class="md">${md(it.body)}</section>
     ${it.source ? `<details class="src"><summary>원문 정보</summary><div class="md">${md(it.source)}</div></details>` : ""}
     <div><button class="btn back">← 전체 목록으로</button></div>
