@@ -1,6 +1,6 @@
 "use strict";
 (() => {
-const CATEGORY_ORDER = ["AI", "비즈니스", "투자", "개발", "생산성", "그린 에너지"];
+const CATEGORY_ORDER = ["AI", "비즈니스", "투자", "개발", "생산성", "그린 에너지", "미래 전망"];
 const COLORS = ["var(--c0)", "var(--c1)", "var(--c2)", "var(--c3)", "var(--c4)", "var(--c5)"];
 const KEY_STORE = "cl.key.v1";
 const $ = (id) => document.getElementById(id);
